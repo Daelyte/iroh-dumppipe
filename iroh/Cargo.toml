@@ -23,7 +23,7 @@ workspace = true
 [dependencies]
 aead = { version = "0.5.2", features = ["bytes", "std"] }
 backon = { version = "1.4" }
-bytes = "1.7"
+bytes = "1.11"
 crypto_box = { version = "0.9.1", features = ["serde", "chacha20"] }
 data-encoding = "2.2"
 der = { version = "0.7", features = ["alloc", "derive"] }
